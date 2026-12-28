@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#0B0B0B"/>
+  <rect x="5" y="5" width="54" height="54" fill="none" stroke="#F5F2ED" stroke-opacity="0.28" stroke-width="1.5"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#F5F2ED">T</text>
+  <rect x="42" y="38" width="8" height="8" fill="#8B0D1A"/>
+</svg>
